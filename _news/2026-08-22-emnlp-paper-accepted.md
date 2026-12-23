@@ -4,4 +4,4 @@ date: 2026-08-22 09:00:00 +0800
 inline: true
 ---
 
-One paper on "End-to-End Differentiable Optimization of Tool-Augmented Visual Reasoning Agent" has been accepted to **EMNLP 2026**.
+Our paper [End-to-End Differentiable Optimization of Tool-Augmented Visual Reasoning via Probabilistic Graphs](https://aclanthology.org/2026.findings-emnlp.2444/) has been accepted to **Findings of EMNLP 2026**!
