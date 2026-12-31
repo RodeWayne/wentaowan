@@ -35,7 +35,7 @@ latest_posts:
 </div>
 
 <!-- 下面开始写你的正文和 Research Statement... -->
-**Welcome to my homepage!** I am an independent researcher working on **world models, representation learning, and continual learning**. I received my Ph.D. in Computer Science and Technology, with a research focus on **Artificial Intelligence**, in December 2025 from the <a href='https://cse.sysu.edu.cn/'>School of Computer Science and Engineering</a> at <a href='https://www.sysu.edu.cn/'>Sun Yat-sen University</a>, where I was a member of the <a href='https://www.sysu-hcp.net/'>HCP Lab</a>, advised by Prof. <a href='http://www.linliang.net/'>Liang Lin</a> and Prof. <a href='https://kezewang.com/index.html'>Keze Wang</a>.
+**Welcome to my homepage!** I am an independent researcher working on **world models, representation learning, and continual learning**. I received my Ph.D. in Computer Science and Technology, with a research focus on **Artificial Intelligence**, in December 2025 from the <a href='https://cse.sysu.edu.cn/'>School of Computer Science and Engineering</a> at <a href='https://www.sysu.edu.cn/'>Sun Yat-sen University</a>, where I was a member of the <a href='https://www.sysu-hcp.net/'>HCP Lab</a>, advised by Prof. <a href='https://kezewang.com/index.html'>Keze Wang</a> and Prof. <a href='http://www.linliang.net/'>Liang Lin</a>.
 <!--
 Write your biography here. Tell the world about yourself. Link to your favorite [subreddit](http://reddit.com). You can put a picture in, too. The code is already in, just name your picture `prof_pic.jpg` and put it in the `img/` folder.
 -->
